@@ -1,0 +1,65 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Editors and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Notebooks and generated documents
+*.ipynb
+.ipynb_checkpoints/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+
+# Datasets, model weights, and serialized artifacts
+*.par
+*.parquet
+*.feather
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+
+# Logs and temporary outputs
+*.log
+*.jsonl
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Fully exclude discarded experiments
+/Discard/
+
+# Preserve only the direct Model subdirectory skeletons
+/Model/*/*
+!/Model/*/.gitkeep
+
+# Preserve only the direct Data subdirectory skeletons
+/Data/*/*
+!/Data/*/.gitkeep
